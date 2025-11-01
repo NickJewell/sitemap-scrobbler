@@ -1,0 +1,64 @@
+domains:
+  - domain: dataiku.com
+    vertical: ai_vendors
+    include_paths:
+      - /news/
+      - /press/
+      - /blog/
+      - /insights/
+      - /company/
+      - /investors/
+    keyword_paths:
+      - /products/
+      - /solutions/
+      - /services/
+    keywords:
+      - ai
+      - agent
+      - automation
+      - integration
+      - platform
+      - sdk
+      - api
+    max_pages_per_run: 200
+  - domain: blog.dataiku.com
+    base_url: https://blog.dataiku.com/
+    vertical: ai_vendors
+    include_paths:
+      - /
+      - /blog/           # keep both, some WP setups prefix
+    keyword_paths:
+      - /category/
+      - /tag/
+    keywords:
+      - ai
+      - data
+      - genai
+      - llm
+    exclude_paths:
+      - /wp-json/
+      - /feed/
+      - /amp/
+    max_pages_per_run: 80
+  - domain: datarobot.com
+    vertical: ai_vendors
+    include_paths:
+      - /news/
+      - /press/
+      - /blog/
+      - /insights/
+      - /company/
+      - /investors/
+    keyword_paths:
+      - /products/
+      - /solutions/
+      - /services/
+    keywords:
+      - ai
+      - agent
+      - automation
+      - integration
+      - platform
+      - sdk
+      - api
+    max_pages_per_run: 200
